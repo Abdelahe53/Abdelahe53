@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Abdellah aka Mr.Vegas</h1>
-<h3 align="center">Modder | Music producer</h3>
+<h3 align="center">Modding | Audio engineering</h3>
 <br clear="right"/>
 
 ## 🛠️ Skills
